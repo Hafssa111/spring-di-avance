@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Définition des beans DAO -->
+    <bean id="dao" class="dao.DaoImpl"/>
+    <bean id="dao2" class="dao.DaoImpl2"/>
+
+    <!-- Définition du bean métier avec injection par constructeur -->
+    <bean id="metier" class="metier.MetierImpl">
+        <property name="dao" ref="dao"/>
+        <property name="dao2" ref="dao2"/>
+    </bean>
+
+</beans>

@@ -1,0 +1,7 @@
+metier\MetierImpl.class
+dao\DaoImpl2.class
+metier\MetierImplV2.class
+dao\IDao.class
+metier\IMetier.class
+dao\DaoImpl.class
+presentation\Presentation2.class
