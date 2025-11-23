@@ -35,6 +35,13 @@
             <version>3.11.2</version>
             <scope>test</scope>
         </dependency>
+        
+        <!-- Pour les annotations comme @PostConstruct -->
+        <dependency>
+            <groupId>javax.annotation</groupId>
+            <artifactId>javax.annotation-api</artifactId>
+            <version>1.3.2</version>
+        </dependency>
     </dependencies>
 
     <build>
@@ -71,6 +78,15 @@
                         </goals>
                     </execution>
                 </executions>
+            </plugin>
+            
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.0.0</version>
+                <configuration>
+                    <mainClass>presentation.Presentation2</mainClass>
+                </configuration>
             </plugin>
         </plugins>
     </build>
